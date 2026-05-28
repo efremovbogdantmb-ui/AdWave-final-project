@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>AdWave Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="logo-container">
+    <span class="logo-text-blue">Ad</span><span class="logo-text-dark">Wave</span>
+  </div>
+
+  <nav class="nav-menu">
+    <ul class="nav-list">
+      <li class="nav-item dropdown">
+        <a href="#" class="nav-link active" id="dropdown-toggle">Главная &#9662;</a>
+        <ul class="dropdown-menu">
+          <li><a href="#" class="dropdown-item" id="link-others" data-target="home-others">Работы других</a></li>
+          <li><a href="#" class="dropdown-item" id="link-my" data-target="home-my">Мои работы</a></li>
+        </ul>
+      </li>
+      <li class="nav-item"><a href="#" class="nav-link" data-target="profile">Профиль</a></li>
+      <li class="nav-item"><a href="#" class="nav-link" data-target="messages">Сообщения</a></li>
+      <li class="nav-item"><a href="#" class="nav-link" data-target="settings">Настройки</a></li>
+      <li class="nav-item"><a href="#" class="nav-link" data-target="logout">Выход</a></li>
+    </ul>
+  </nav>                     
+
+  <!-- Раздел: Работы других (Карусель) -->
+  <div id="home-others-block" class="content-section visible">
+    <div class="image-carousel-container">
+      <button class="carousel-btn btn-prev" id="prev-btn">&#8249;</button>
+      <div class="image-carousel" id="carousel">
+        <div class="image-card">
+          <img src="https://picsum.photos" alt="Рекламный баннер 1">
+        </div>
+        <div class="image-card">
+          <img src="https://picsum.photos" alt="Рекламный баннер 2">
+        </div>
+        <div class="image-card">
+          <img src="https://picsum.photos" alt="Рекламный баннер 3">
+        </div>
+      </div>
+      <button class="carousel-btn btn-next" id="next-btn">&#8250;</button>
+    </div>
+  </div>
+
+  <!-- Раздел: Мои работы -->
+  <div id="home-my-block" class="content-section">
+    <p class="testing-text">У вас пока нет работ</p>
+    <button class="save-button disabled-btn">Создать новую работу</button>
+  </div>
+
+  <div id="profile-block" class="content-section">
+    <label for="file-input" class="avatar-container">
+      <span class="avatar-placeholder" id="placeholder-text">Нажмите, чтобы загрузить фото</span>
+      <img id="avatar-preview" class="avatar-image" src="#" alt="Аватар">
+    </label>
+    <input type="file" id="file-input" accept="image/*">
+
+    <div class="input-group">
+      <label class="input-label" for="username">Ваше имя</label>
+      <input type="text" id="username" class="custom-input" placeholder="Введите имя...">
+    </div>
+  </div>
+
+  <div id="messages-block" class="content-section">
+    <p class="testing-text">Эта функция еще тестируется</p>
+  </div>
+
+  <div id="settings-block" class="content-section">
+    <div class="input-group">
+      <label class="input-label" for="user-password">Новый пароль</label>
+      <input type="password" id="user-password" class="custom-input" placeholder="Введите новый пароль...">
+    </div>
+    <button class="save-button" id="save-password-btn">Сохранить</button>
+  </div>
+
+  <div id="logout-block" class="content-section">
+    <p class="testing-text">Вы точно хотите выйти из приложения?</p>
+    <div class="btn-group">
+      <button class="confirm-btn btn-yes" id="logout-yes">Да</button>
+      <button class="confirm-btn btn-no" id="logout-no">Нет</button>
+    </div>
+  </div>
+
+  <footer class="app-footer">
+    <span class="footer-text">Служба поддержки:</span>
+    <a href="tel:+1234567890" class="footer-phone">+1234567890</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
